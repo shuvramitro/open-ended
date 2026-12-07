@@ -1,0 +1,73 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Uthsob Ticket Booking</title>
+
+    <style>
+        .container {
+            width: 600px;
+            margin: 50px auto;
+            padding: 30px;
+            border: 8px double black;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+
+        button {
+            background: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h3>Movie Uthsob Ticket Booking</h3>
+
+    <form method="POST">
+
+        <label>Select Booking Date:</label>
+
+        <input type="date"
+               name="booking_date"
+               required>
+
+        <label>Select Ticket Type:</label>
+
+        <select name="ticket_type" required>
+
+            <option value="">-- Choose --</option>
+
+            <option value="Normal Seat">
+                1: Normal Seat (350 BDT)
+            </option>
+
+            <option value="Premium Seat">
+                2: Premium Seat (500 BDT)
+            </option>
+
+        </select>
+
+        <button type="submit" name="submit">
+            Book Ticket
+        </button>
+
+    </form>
+
+    <p><?php echo $message; ?></p>
+
+</div>
+
+</body>
+</html>

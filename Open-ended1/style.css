@@ -1,0 +1,194 @@
+/* style.css - styling for index.php and admin.php */
+
+/* ---------- basic page ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #1d2433;
+  background-color: #f5f7fb;
+}
+
+/* ---------- top header ---------- */
+header {
+  background-color: #1d2433;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.25rem 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0;
+  opacity: 0.8;
+}
+
+/* ---------- main content ---------- */
+main {
+  max-width: 820px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+/* ---------- event card ---------- */
+.event {
+  display: flex;
+  gap: 1rem;
+  background-color: white;
+  border: 1px solid #d9dfec;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* blue date box (05 Dec) */
+.event time {
+  flex: 0 0 64px;
+  height: 64px;
+  border-radius: 6px;
+  background-color: #1f5eff;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.event time b {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.info h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.25rem;
+}
+
+.meta {
+  color: #556666;
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.seats {
+  font-weight: 600;
+}
+
+/* ---------- forms, inputs and buttons ---------- */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+input {
+  flex: 1 1 150px;
+  padding: 0.55rem;
+  border: 1px solid #d9dfec;
+  border-radius: 6px;
+  font: inherit;
+}
+
+button {
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background-color: pink;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* red outline button (Cancel / Delete) */
+button.ghost {
+  background-color: transparent;
+  color: #b3261e;
+  border: 1px solid #b3261e;
+}
+
+/* yellow outline when using the keyboard (accessibility) */
+:focus-visible {
+  outline: 3px solid #ffb703;
+  outline-offset: 2px;
+}
+
+/* ---------- success and error messages ---------- */
+.notice {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.notice.ok {
+  background-color: #e3f5ea;
+  color: #177245;
+}
+
+.notice.err {
+  background-color: #fbe7e5;
+  color: #b3261e;
+}
+
+/* ---------- admin page ---------- */
+.panel {
+  background-color: white;
+  border: 1px solid #d9dfec;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.panel h2 {
+  flex: 1 1 100%;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* white links inside the dark header */
+a.hl {
+  color: white;
+}
+
+/* Edit button */
+a.btn {
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  background-color: pink;
+  color: white;
+  text-decoration: none;
+}
+
+/* ---------- responsive: small screens (phones) ---------- */
+@media (max-width: 560px) {
+  .event {
+    flex-direction: column;
+  }
+
+  .event time {
+    flex-basis: auto;
+    width: 64px;
+  }
+
+  button {
+    flex: 1 1 100%;
+  }
+}
